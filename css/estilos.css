@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Caveat&display=swap');
+@font-face {
+    font-family: "Chilanka";
+    src: url(../font/Chilanka-Regular.ttf);
+}
+@font-face {
+    font-family: "Bubbler";
+    src: url("../font/BubblerOne-Regular.ttf");
+}
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header, footer{
+    background-color: #000000;
+    text-align: center;
+    font-size: 16px;
+    color: hsl(0, 100%, 48%);
+    padding: 10px 0px;
+    position: relative;
+}	
+footer{
+    background-color: #000000;
+    margin-top: 2.5%;
+    height: 70px;
+}
+h4{
+    padding-top: 10px;
+    font-size:30px;
+    font-family: Chilanka ;
+    text-align: center; 
+}
+
+.colorin{
+
+    background-color: #cf1d1d;
+    margin-top: 2.5%;
+    margin-left: 5%;
+    width: 90%;
+    height: 450px;
+	
+    position: relative;
+}
+.capas{
+    width: 70%;
+    height: 50px;
+    margin-top:20px;
+    margin-left: 10%;
+}
+button{
+    margin-top: 20px;
+    margin-left: 42.5%;
+    width: 15%;
+    height: 25Px;
+    font-size: 1.2rem;
+}
+
+#colorado {
+    margin: auto;
+    margin-top: 20px;
+    width: 80%;
+    height: 200px;
+    border: 5px solid #000;
+    background-color: #fff;
+    display: flex;
+    flex-wrap: wrap; /* Para que las bolas bajen de renglón si se llena la fila */
+    gap: 5px 15px;       /* Espacio entre cada bola */
+    padding: 5px;       /* Esto acerca las bolas al borde negro de la caja que vimos antes */
+    overflow-y: auto; 
+}
+
+.bola {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%; /* Vuelve el cuadrado un círculo perfecto */
+    border: 3px solid #000; /* Borde negro */
+}
